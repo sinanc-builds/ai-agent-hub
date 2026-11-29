@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" font-family="DejaVu Sans, Arial, sans-serif">
+<rect width="1280" height="640" fill="#15202B"/><rect y="624" width="1280" height="16" fill="#C8102E"/>
+<rect x="90" y="190" width="60" height="6" fill="#C8102E"/>
+<text x="90" y="240" fill="#C8102E" font-size="24" font-weight="700" letter-spacing="5">SINAN C.</text>
+<text x="90" y="330" fill="#FFFFFF" font-size="68" font-weight="700">AI Agent Hub</text>
+<text x="90" y="395" fill="#9FB3C8" font-size="26">5 agents · 17 tool servers · 80+ tools · a knowledge base that learns</text>
+<text x="90" y="435" fill="#9FB3C8" font-size="26">Humans approve. Agents assist. Self-hosted on one GPU.</text>
+<text x="90" y="560" fill="#5F7389" font-size="22">github.com/sinanc-builds/ai-agent-hub</text>
+<g transform="translate(1080,250)" stroke="#3B4D60" stroke-width="2" fill="none">
+<line x1="0" y1="0" x2="-90" y2="-110"/><line x1="0" y1="0" x2="90" y2="-110"/><line x1="0" y1="0" x2="-110" y2="70"/><line x1="0" y1="0" x2="110" y2="70"/><line x1="0" y1="0" x2="0" y2="140"/>
+<circle cx="-90" cy="-110" r="13" fill="#15202B"/><circle cx="90" cy="-110" r="13" fill="#15202B"/><circle cx="-110" cy="70" r="13" fill="#15202B"/><circle cx="110" cy="70" r="13" fill="#15202B"/><circle cx="0" cy="140" r="13" fill="#15202B"/>
+<circle cx="0" cy="0" r="26" fill="#15202B" stroke="#C8102E" stroke-width="3"/><circle cx="0" cy="0" r="9" fill="#C8102E" stroke="none"/></g>
+</svg>

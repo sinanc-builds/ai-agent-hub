@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" font-family="DejaVu Sans, Arial, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5F7389"/></marker></defs>
+<rect width="1200" height="760" fill="#15202B"/>
+<text x="40" y="52" fill="#FFFFFF" font-size="28" font-weight="700">AI Agent Hub · architecture</text>
+<text x="40" y="82" fill="#9FB3C8" font-size="16">22 services in one compose stack · counts as of Nov 2026</text>
+<g font-size="15">
+<!-- interfaces -->
+<text x="40" y="130" fill="#C8102E" font-size="13" font-weight="700" letter-spacing="2">INTERFACES</text>
+<rect x="40" y="140" width="1120" height="56" rx="6" fill="#1F2D3D" stroke="#3B4D60"/>
+<text x="60" y="174" fill="#FFFFFF">Web UI (27 pages)  ·  Live event stream (WebSocket)  ·  Telegram  ·  WhatsApp  ·  Discord</text>
+<!-- gateway -->
+<text x="40" y="236" fill="#C8102E" font-size="13" font-weight="700" letter-spacing="2">CONTROL</text>
+<rect x="40" y="246" width="1120" height="70" rx="6" fill="#1F2D3D" stroke="#C8102E" stroke-width="2"/>
+<text x="60" y="275" fill="#FFFFFF" font-weight="700">API gateway · 36 route files</text>
+<text x="60" y="300" fill="#9FB3C8">4 roles, 40+ permissions · short-lived tokens with rotation · login lockout · rate and token budgets · approval queue · audit log</text>
+<!-- agents -->
+<text x="40" y="356" fill="#C8102E" font-size="13" font-weight="700" letter-spacing="2">AGENTS</text>
+<rect x="40" y="366" width="250" height="150" rx="6" fill="#1F2D3D" stroke="#3B4D60"/>
+<text x="60" y="396" fill="#FFFFFF" font-weight="700">Master agent</text>
+<text x="60" y="422" fill="#9FB3C8">plans and delegates</text>
+<text x="60" y="446" fill="#9FB3C8">circuit breaker</text>
+<text x="60" y="470" fill="#9FB3C8">per sub-agent</text>
+<g fill="#1F2D3D" stroke="#3B4D60">
+<rect x="330" y="366" width="150" height="60" rx="6"/><rect x="500" y="366" width="150" height="60" rx="6"/>
+<rect x="330" y="456" width="150" height="60" rx="6"/><rect x="500" y="456" width="150" height="60" rx="6"/></g>
+<text x="405" y="401" fill="#FFFFFF" text-anchor="middle">Code</text><text x="575" y="401" fill="#FFFFFF" text-anchor="middle">Data</text>
+<text x="405" y="491" fill="#FFFFFF" text-anchor="middle">DevOps</text><text x="575" y="491" fill="#FFFFFF" text-anchor="middle">Web</text>
+<line x1="290" y1="441" x2="326" y2="441" stroke="#5F7389" stroke-width="2" marker-end="url(#a)"/>
+<!-- autonomous -->
+<rect x="690" y="366" width="470" height="150" rx="6" fill="#1F2D3D" stroke="#3B4D60"/>
+<text x="710" y="396" fill="#FFFFFF" font-weight="700">Autonomous manager</text>
+<text x="710" y="422" fill="#9FB3C8">12 scheduled jobs, no LLM: backups, health, SSL, costs …</text>
+<text x="710" y="446" fill="#9FB3C8">8 AI skills, delegated to agents: security scan,</text>
+<text x="710" y="470" fill="#9FB3C8">log analysis, code review, issue triage …</text>
+<text x="710" y="494" fill="#9FB3C8">priority queue: chat before background work</text>
+<!-- tools / brain / models -->
+<text x="40" y="556" fill="#C8102E" font-size="13" font-weight="700" letter-spacing="2">TOOLS · KNOWLEDGE · MODELS</text>
+<rect x="40" y="566" width="360" height="110" rx="6" fill="#1F2D3D" stroke="#3B4D60"/>
+<text x="60" y="596" fill="#FFFFFF" font-weight="700">17 MCP servers · 80+ tools</text>
+<text x="60" y="622" fill="#9FB3C8">containers, metrics, issues, storage,</text>
+<text x="60" y="646" fill="#9FB3C8">research, media, monitoring …</text>
+<rect x="420" y="566" width="360" height="110" rx="6" fill="#1F2D3D" stroke="#3B4D60"/>
+<text x="440" y="596" fill="#FFFFFF" font-weight="700">Brain (RAG)</text>
+<text x="440" y="622" fill="#9FB3C8">learns from chats, fixes, resolved issues</text>
+<text x="440" y="646" fill="#9FB3C8">hybrid search · rank fusion · quality filter</text>
+<rect x="800" y="566" width="360" height="110" rx="6" fill="#1F2D3D" stroke="#3B4D60"/>
+<text x="820" y="596" fill="#FFFFFF" font-weight="700">Models</text>
+<text x="820" y="622" fill="#9FB3C8">local first on own GPU</text>
+<text x="820" y="646" fill="#9FB3C8">cloud models as configurable fallback</text>
+</g>
+<rect x="40" y="700" width="1120" height="36" rx="6" fill="#0F1821" stroke="#3B4D60"/>
+<text x="60" y="724" fill="#9FB3C8" font-size="14">Data: PostgreSQL (38 tables) · Redis · Qdrant vectors · S3 object storage    |    Runs in Docker on a home server</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" font-family="DejaVu Sans, Arial, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#C8102E"/></marker></defs>
+<rect width="1200" height="380" fill="#15202B"/>
+<text x="40" y="52" fill="#FFFFFF" font-size="28" font-weight="700">Guardrails between a request and an action</text>
+<text x="40" y="82" fill="#9FB3C8" font-size="16">Humans approve. Agents assist.</text>
+<g font-size="15" text-anchor="middle">
+<g fill="#1F2D3D" stroke="#3B4D60">
+<rect x="40" y="130" width="160" height="110" rx="6"/><rect x="230" y="130" width="160" height="110" rx="6"/><rect x="420" y="130" width="160" height="110" rx="6"/>
+<rect x="610" y="130" width="160" height="110" rx="6"/><rect x="800" y="130" width="160" height="110" rx="6" stroke="#C8102E" stroke-width="2"/><rect x="990" y="130" width="170" height="110" rx="6"/></g>
+<text x="120" y="172" fill="#FFFFFF" font-weight="700">Identity</text><text x="120" y="198" fill="#9FB3C8">token, lockout</text>
+<text x="310" y="172" fill="#FFFFFF" font-weight="700">Role</text><text x="310" y="198" fill="#9FB3C8">4 roles</text><text x="310" y="220" fill="#9FB3C8">40+ permissions</text>
+<text x="500" y="172" fill="#FFFFFF" font-weight="700">Budget</text><text x="500" y="198" fill="#9FB3C8">requests and</text><text x="500" y="220" fill="#9FB3C8">tokens per user</text>
+<text x="690" y="172" fill="#FFFFFF" font-weight="700">Agent</text><text x="690" y="198" fill="#9FB3C8">circuit breaker</text><text x="690" y="220" fill="#9FB3C8">per sub-agent</text>
+<text x="880" y="172" fill="#FFFFFF" font-weight="700">Approval</text><text x="880" y="198" fill="#9FB3C8">queue for</text><text x="880" y="220" fill="#9FB3C8">agent tools</text>
+<text x="1075" y="172" fill="#FFFFFF" font-weight="700">Audit</text><text x="1075" y="198" fill="#9FB3C8">auth, permission</text><text x="1075" y="220" fill="#9FB3C8">and tool calls logged</text>
+</g>
+<g stroke="#C8102E" stroke-width="2" marker-end="url(#a)"><line x1="200" y1="185" x2="226" y2="185"/><line x1="390" y1="185" x2="416" y2="185"/><line x1="580" y1="185" x2="606" y2="185"/><line x1="770" y1="185" x2="796" y2="185"/><line x1="960" y1="185" x2="986" y2="185"/></g>
+<text x="40" y="300" fill="#9FB3C8" font-size="15">Terminal and container control are restricted to the super-admin role. Built for a trusted home network, not for exposure to the internet.</text>
+<text x="40" y="330" fill="#5F7389" font-size="14">Cost per user and model is tracked; local models are used first.</text>
+</svg>
