@@ -69,9 +69,8 @@ The browser talks to a single API gateway. The gateway handles authentication, p
 
 - A clear architecture decision saves more time than any single feature: centralising tools behind one hub made every later integration cheaper.
 - Guardrails are a product feature, not overhead. Roles, approvals and budgets are what make it reasonable to give agents real access to real systems.
-- Running models locally changes the economics: experiments become free, so the team iterates more and pays for the cloud only where it adds value.
+- Running models locally changes the economics: experiments become free, so we iterate more and pay for the cloud only where it adds value.
 - Fewer moving parts beat more agents. Consolidating background work into one manager made the system easier to operate and to explain.
-- Measuring the system honestly, with counted numbers instead of estimates, builds more trust with reviewers than big claims.
 
 ## Authors
 
