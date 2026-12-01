@@ -1,0 +1,6 @@
+# Ignore everything except Markdown and docs/images
+*
+!*/
+!.gitignore
+!*.md
+!docs/images/**
